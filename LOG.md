@@ -23,3 +23,5 @@
 - 2026-11-18: Recommend separately scoring copyable invariance controls and adding conditional foil attraction before the main run; record these as proposals, leaving PLAN.md predictions and Gate 1 questions unchanged pending review.
 - 2026-11-25: User authorized creating a public GitHub repository and pushing this project; publish source, documentation, research results and the Gate 1 review gallery, excluding the machine-specific console log and existing ignored secret/cache files.
 - 2026-11-25: Preserve file bytes with .gitattributes so Git's automatic line-ending conversion cannot invalidate the saved source and artifact hashes.
+- 2026-12-09: Preserve the newer license/Zenodo commit, add a shared report landing page and direct README links, and publish the existing static reports from the default branch with GitHub Pages; peers should not need a checkout or a third-party HTML preview service.
+- 2026-12-09: Keep the validated scientific artifacts and generators unchanged; check all local HTML links/assets, then verify the deployed pages and representative review interactions without authentication.
